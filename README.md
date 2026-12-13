@@ -104,3 +104,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 - [Mozc](https://github.com/google/mozc) の OSS 辞書（IPAdic ほか）— IPAdic のライセンス表示が必要
 - [Wikipedia 日本語版](https://ja.wikipedia.org/)の見出し語と読み、麻雀記事でのカタカナ語の出現数（説明文は使っていない）— CC BY-SA 4.0
 - そのほか語の存在と読みの確認に使った Web 上の出典は `data/refs.tsv` にある
+
+## 文書変更時の CI
+
+ビルドやテストの入力に当たらない文書だけを変更したときは、CI でビルドとテストを省略する。文書、ADR、記録に必要な検査は実行する。コード、設定、ビルド・テストの入力を含む変更では、既存の検査を実行する。 [workflow](.github/workflows/ci.yml)
